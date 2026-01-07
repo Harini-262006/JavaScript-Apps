@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Elements Demo</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .democlass {
+            font-size: 18px;
+            color: #444;
+        }
+
+        table {
+            margin: 15px auto;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 8px;
+            cursor: pointer;
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="simple"><b>WELCOME TO VIGNAN'S LARA</b></h1>
+
+    <p id="demo"></p>
+
+    <!-- Input and button -->
+    <input type="text" id="username" placeholder="Enter your name">
+    <br>
+    <button onclick="showName()">Submit</button>
+
+    <p id="output"></p>
+
+    <!-- Department List -->
+    <h3>Departments</h3>
+    <ul id="deptList"></ul>
+
+    <!-- JavaScript file -->
+    <script src="Domupdate.js"></script>
+
+</body>
+</html>

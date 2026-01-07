@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Signup Page</title>
+    <script src="validate.js"></script>
+</head>
+<body>
+
+<h2>Please signup here!!!</h2>
+
+<form action="success.html" onsubmit="return validate()">
+
+    <label>Enter UserName:</label>
+    <input type="text" id="user" required>
+    <br><br>
+
+    <label>Enter Password:</label>
+    <input type="password" id="pass" required>
+    <br><br>
+
+    <label>Confirm Password:</label>
+    <input type="password" id="conpass" required>
+    <br><br>
+
+    <label>Select Gender:</label>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+    <br><br>
+
+    <label>Enter Mobile Number:</label>
+    <input type="text" id="mobile" required>
+    <br><br>
+
+    <label>Enter DOB:</label>
+    <input type="date" id="dob">
+    <br><br>
+
+    <label>Enter Address:</label><br>
+    <textarea id="address" rows="4" cols="30"></textarea>
+    <br><br>
+
+    <label>Select Qualification:</label>
+    <select id="qualification">
+        <option>Select</option>
+        <option>UG</option>
+        <option>PG</option>
+        <option>Diploma</option>
+    </select>
+    <br><br>
+
+    <label>Choose your Skills:</label><br>
+    <select multiple>
+        <option>Java</option>
+        <option>HTML5</option>
+        <option>CSS3</option>
+        <option>JavaScript</option>
+    </select>
+    <br><br>
+
+    <label>Preferred Shift:</label>
+    <input type="checkbox"> DayShift
+    <input type="checkbox"> NightShift
+    <input type="checkbox"> Day/Night
+    <br><br>
+
+    <label>Upload your resume:</label>
+    <input type="file">
+    <br><br>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>

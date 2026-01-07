@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script type="Module">
+         import {studentNames,empInfo} from "./module3.js";
+        const studentName = studentNames[1];
+        const employ = empInfo.emp_name ;
+
+        document.getElementById("demo").innerHTML = `Student Name is ${studentName} and Employee Name is ${employ}`;
+    </script>
+    
+</body>
+</html>
